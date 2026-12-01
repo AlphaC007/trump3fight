@@ -1,26 +1,8 @@
 {
-  "generated_at_utc": "2026-11-30T18:23:43.158865Z",
+  "generated_at_utc": "2026-12-01T00:45:15.600579Z",
   "count_raw": 200,
-  "count_daily": 68,
+  "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-09-24T11:08:00Z",
-      "price_usd": 1.977628908746515,
-      "top10_holder_pct": 88.4259,
-      "bull_probability_pct": 39.67,
-      "dex": {
-        "buys_24h": 5225.0,
-        "sells_24h": 5825.0,
-        "txn_total_24h": 11050,
-        "buy_sell_ratio_24h": 0.897
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-09-24T16:14:42Z",
       "price_usd": 2.0723911712184333,
@@ -3602,15 +3584,33 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2026-12-01T00:45:14Z",
+      "price_usd": 0.7453240834821931,
+      "top10_holder_pct": 87.8452,
+      "bull_probability_pct": 40.64,
+      "dex": {
+        "buys_24h": 10057.0,
+        "sells_24h": 10470.0,
+        "txn_total_24h": 20527,
+        "buy_sell_ratio_24h": 0.9606
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
     {
       "day": "2026-09-24",
-      "price_usd": 2.025,
-      "top10_holder_pct": 88.412,
-      "bull_probability_pct": 39.125,
-      "samples": 2
+      "price_usd": 2.0724,
+      "top10_holder_pct": 88.3982,
+      "bull_probability_pct": 38.58,
+      "samples": 1
     },
     {
       "day": "2026-09-25",
@@ -4080,6 +4080,13 @@
       "top10_holder_pct": 87.7383,
       "bull_probability_pct": 44.645,
       "samples": 2
+    },
+    {
+      "day": "2026-12-01",
+      "price_usd": 0.7453,
+      "top10_holder_pct": 87.8452,
+      "bull_probability_pct": 40.64,
+      "samples": 1
     }
   ]
 }
