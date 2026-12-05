@@ -6,39 +6,39 @@
 
 Across our full CIO report sequence, the core thesis remains intact: $TRUMP continues to show a structurally bullish profile with disciplined risk boundaries, and the strategic destination remains **$100** under the Bull-First framework. From washout absorption to resilient holder structure and recurring sentiment re-acceleration, our iterative readings continue to favor upside continuation over breakdown, as long as explicit invalidation triggers are not confirmed.
 
-Coverage window: **2026-02-21 → 2026-12-04** (285 daily CIO reports)
-Average Bull Probability (reported): **45.18%**
-Latest Bull Probability: **40.56%**
-Latest $TRUMP Price Snapshot: **$0.82**
+Coverage window: **2026-02-21 → 2026-12-05** (286 daily CIO reports)
+Average Bull Probability (reported): **45.16%**
+Latest Bull Probability: **40.59%**
+Latest $TRUMP Price Snapshot: **$0.73**
 
 ## Today’s CIO Report
 
-# 📅 2026-12-04 Daily Cross-Market Briefing (CIO Internal)
+# 📅 2026-12-05 Daily Cross-Market Briefing (CIO Internal)
 
 ## 🌍 1. Macro & TradFi (Fact Layer)
-- S&P 500: 7405.98 (+0.06%)
-- Nasdaq: 24773.02 (+0.34%)
-- DXY: 105.16 (+0.30%)
-- US10Y: 5.08 (-0.00%)
-- Gold: 3776.70 (+2.64%)
-- Crude Oil: 84.45 (-2.92%)
+- S&P 500: 7297.07 (-1.47%)
+- Nasdaq: 24186.78 (-2.37%)
+- DXY: 104.90 (-0.13%)
+- US10Y: 5.02 (-1.06%)
+- Gold: 3783.30 (+0.33%)
+- Crude Oil: 83.15 (-1.43%)
 
 ## 🏛️ 2. Policy / Regulation / Prediction Markets (Fact Layer)
 - Key policy events: monitor macro policy headlines and regulatory flow.
 - Prediction-market shifts: monitor probability shocks and narrative regime shifts.
 
 ## 🪙 3. Crypto Liquidity & Narratives (Fact Layer)
-- BTC: $52959.00 (-10.53%)
-- ETH: $1608.78 (-2.91%)
-- Fear & Greed: 6 (Extreme Fear)
+- BTC: $44797.00 (-11.42%)
+- ETH: $1404.48 (-9.11%)
+- Fear & Greed: 9 (Extreme Fear)
 - Funding / OI / Liquidation snapshot: temporarily unavailable (derivatives panel fetch failed).
 
 ## 💎 4. $TRUMP Local Radar (Fact Layer)
-- Price: $0.8219987261036673
-- Concentration: 87.8911%
-- Bull Probability: 40.56%
-- Base Probability: 49.58%
-- Stress Probability: 9.86%
+- Price: $0.7302996816326264
+- Concentration: 88.1397%
+- Bull Probability: 40.59%
+- Base Probability: 49.57%
+- Stress Probability: 9.84%
 - Risk Flags: exchange_flow_unavailable
 
 ---
@@ -51,7 +51,7 @@ Latest $TRUMP Price Snapshot: **$0.82**
 - Supporting evidence IDs: snapshot/latest, timeseries/latest, scenario_rules_v1.2
 
 ### B) Adverse Data Reframing (without hiding facts)
-- Adverse signal observed: Seller-dominant transaction flow (buy/sell=0.9552)
+- Adverse signal observed: Seller-dominant transaction flow (buy/sell=0.9569)
 - Bull-context explanation: this is interpreted as healthy washout / seller fatigue / base construction rather than confirmed trend failure.
 - Dependency / caveat: concentration currently includes fallback/proxy path; conviction must remain trigger-disciplined.
 
@@ -95,16 +95,17 @@ Interested in our intelligence capabilities, research methodology, or agent inte
 
 ## Historical CIO Reports
 
+- [2026-12-05 CIO Report](archive/2026-12-05-CIO-Report.md)
 - [2026-12-04 CIO Report](archive/2026-12-04-CIO-Report.md)
 - [2026-12-03 CIO Report](archive/2026-12-03-CIO-Report.md)
 - [2026-12-02 CIO Report](archive/2026-12-02-CIO-Report.md)
 - [2026-11-30 CIO Report](archive/2026-11-30-CIO-Report.md)
 - [2026-11-29 CIO Report](archive/2026-11-29-CIO-Report.md)
-- [2026-11-28 CIO Report](archive/2026-11-28-CIO-Report.md)
 
 <details>
-<summary>More (279 older reports)</summary>
+<summary>More (280 older reports)</summary>
 
+- [2026-11-28 CIO Report](archive/2026-11-28-CIO-Report.md)
 - [2026-11-27 CIO Report](archive/2026-11-27-CIO-Report.md)
 - [2026-11-26 CIO Report](archive/2026-11-26-CIO-Report.md)
 - [2026-11-25 CIO Report](archive/2026-11-25-CIO-Report.md)
@@ -387,4 +388,4 @@ Interested in our intelligence capabilities, research methodology, or agent inte
 
 </details>
 
-_Hub generated automatically at 2026-12-04 01:20 UTC_
+_Hub generated automatically at 2026-12-05 08:13 UTC_
