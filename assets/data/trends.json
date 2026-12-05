@@ -1,62 +1,8 @@
 {
-  "generated_at_utc": "2026-12-04T02:50:43.102427Z",
+  "generated_at_utc": "2026-12-05T10:10:32.929912Z",
   "count_raw": 200,
   "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-09-27T04:18:56Z",
-      "price_usd": 2.0874907460373002,
-      "top10_holder_pct": 88.4524,
-      "bull_probability_pct": 39.48,
-      "dex": {
-        "buys_24h": 3528.0,
-        "sells_24h": 3987.0,
-        "txn_total_24h": 7515,
-        "buy_sell_ratio_24h": 0.8849
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
-    {
-      "ts": "2026-09-27T11:25:38Z",
-      "price_usd": 2.1355176340219737,
-      "top10_holder_pct": 88.4913,
-      "bull_probability_pct": 40.38,
-      "dex": {
-        "buys_24h": 3534.0,
-        "sells_24h": 3745.0,
-        "txn_total_24h": 7279,
-        "buy_sell_ratio_24h": 0.9437
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
-    {
-      "ts": "2026-09-27T16:08:10Z",
-      "price_usd": 2.1308398801954453,
-      "top10_holder_pct": 88.5414,
-      "bull_probability_pct": 40.23,
-      "dex": {
-        "buys_24h": 3732.0,
-        "sells_24h": 3998.0,
-        "txn_total_24h": 7730,
-        "buy_sell_ratio_24h": 0.9335
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-09-28T04:20:11Z",
       "price_usd": 2.0555889099512443,
@@ -3602,16 +3548,63 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2026-12-04T14:20:34Z",
+      "price_usd": 0.8057868167038299,
+      "top10_holder_pct": 88.1271,
+      "bull_probability_pct": 40.85,
+      "dex": {
+        "buys_24h": 12677.0,
+        "sells_24h": 13017.0,
+        "txn_total_24h": 25694,
+        "buy_sell_ratio_24h": 0.9739
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
+    },
+    {
+      "ts": "2026-12-04T20:09:32Z",
+      "price_usd": 0.7730117012825293,
+      "top10_holder_pct": 88.0064,
+      "bull_probability_pct": 40.93,
+      "dex": {
+        "buys_24h": 10274.0,
+        "sells_24h": 10489.0,
+        "txn_total_24h": 20763,
+        "buy_sell_ratio_24h": 0.9795
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
+    },
+    {
+      "ts": "2026-12-05T06:38:31Z",
+      "price_usd": 0.7302996816326264,
+      "top10_holder_pct": 88.1397,
+      "bull_probability_pct": 40.59,
+      "dex": {
+        "buys_24h": 5330.0,
+        "sells_24h": 5570.0,
+        "txn_total_24h": 10900,
+        "buy_sell_ratio_24h": 0.9569
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
-    {
-      "day": "2026-09-27",
-      "price_usd": 2.1179,
-      "top10_holder_pct": 88.495,
-      "bull_probability_pct": 40.03,
-      "samples": 3
-    },
     {
       "day": "2026-09-28",
       "price_usd": 2.033,
@@ -4083,9 +4076,16 @@
     },
     {
       "day": "2026-12-04",
-      "price_usd": 0.822,
-      "top10_holder_pct": 87.8911,
-      "bull_probability_pct": 40.56,
+      "price_usd": 0.8003,
+      "top10_holder_pct": 88.0082,
+      "bull_probability_pct": 40.78,
+      "samples": 3
+    },
+    {
+      "day": "2026-12-05",
+      "price_usd": 0.7303,
+      "top10_holder_pct": 88.1397,
+      "bull_probability_pct": 40.59,
       "samples": 1
     }
   ]
