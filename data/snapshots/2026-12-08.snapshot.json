@@ -1,19 +1,19 @@
 {
-  "as_of_utc": "2026-12-08T10:13:50Z",
+  "as_of_utc": "2026-12-08T17:40:36Z",
   "asset": "TRUMP",
   "market": {
-    "price_usd": 0.7569790040820148,
-    "mcap_usd": 756978009.9624162,
-    "volume_24h_usd": 2177486.2543881997,
-    "liquidity_usd": 8167800.914398339,
-    "fdv_usd": 756978009.9624162,
-    "buys_24h": 6967.0,
-    "sells_24h": 7287.0,
-    "txn_total_24h": 14254,
-    "buy_sell_txn_ratio_24h": 0.9561
+    "price_usd": 0.7607755955831458,
+    "mcap_usd": 760774596.4775877,
+    "volume_24h_usd": 1924193.868779669,
+    "liquidity_usd": 8190855.067369745,
+    "fdv_usd": 760774596.4775877,
+    "buys_24h": 6450.0,
+    "sells_24h": 6593.0,
+    "txn_total_24h": 13043,
+    "buy_sell_txn_ratio_24h": 0.9783
   },
   "onchain": {
-    "top10_holder_pct": 87.7178,
+    "top10_holder_pct": 87.6105,
     "top10_holder_source": "binance-web3",
     "dex_depth_2pct_usd": null,
     "exchange_inflow_usd_24h": null,
@@ -22,9 +22,9 @@
     "exchange_flow_source": null
   },
   "derived": {
-    "liq_fdv_ratio": 0.01079,
-    "liquidity_change_24h": -0.006503,
-    "price_change_24h_pct": 0.84
+    "liq_fdv_ratio": 0.010766,
+    "liquidity_change_24h": -0.003699,
+    "price_change_24h_pct": 1.28
   },
   "derivatives": {
     "source": "binance-futures",
@@ -32,9 +32,9 @@
     "error": "symbol_not_found:TRUMPUSDT"
   },
   "scenario_probabilities": {
-    "Bull": 0.4057,
-    "Base": 0.4958,
-    "Stress": 0.0985
+    "Bull": 0.4092,
+    "Base": 0.495,
+    "Stress": 0.0958
   },
   "risk_flags": [
     {
