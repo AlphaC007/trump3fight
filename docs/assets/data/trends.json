@@ -1,26 +1,8 @@
 {
-  "generated_at_utc": "2026-12-08T22:53:24.153578Z",
+  "generated_at_utc": "2026-12-09T10:15:19.806798Z",
   "count_raw": 200,
-  "count_daily": 68,
+  "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-10-02T11:54:21Z",
-      "price_usd": 2.140257791053944,
-      "top10_holder_pct": 88.3947,
-      "bull_probability_pct": 41.65,
-      "dex": {
-        "buys_24h": 6764.0,
-        "sells_24h": 6594.0,
-        "txn_total_24h": 13358,
-        "buy_sell_ratio_24h": 1.0258
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-10-02T17:10:20Z",
       "price_usd": 2.115743798405296,
@@ -3602,15 +3584,33 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2026-12-09T10:15:18Z",
+      "price_usd": 0.7446690410975293,
+      "top10_holder_pct": 87.6822,
+      "bull_probability_pct": 47.91,
+      "dex": {
+        "buys_24h": 5518.0,
+        "sells_24h": 5160.0,
+        "txn_total_24h": 10678,
+        "buy_sell_ratio_24h": 1.0694
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
     {
       "day": "2026-10-02",
-      "price_usd": 2.128,
-      "top10_holder_pct": 88.2304,
-      "bull_probability_pct": 44.755,
-      "samples": 2
+      "price_usd": 2.1157,
+      "top10_holder_pct": 88.066,
+      "bull_probability_pct": 47.86,
+      "samples": 1
     },
     {
       "day": "2026-10-03",
@@ -4080,6 +4080,13 @@
       "top10_holder_pct": 87.6563,
       "bull_probability_pct": 40.8625,
       "samples": 4
+    },
+    {
+      "day": "2026-12-09",
+      "price_usd": 0.7447,
+      "top10_holder_pct": 87.6822,
+      "bull_probability_pct": 47.91,
+      "samples": 1
     }
   ]
 }
