@@ -1,26 +1,8 @@
 {
-  "generated_at_utc": "2026-12-13T03:38:55.433426Z",
+  "generated_at_utc": "2026-12-13T12:14:32.051581Z",
   "count_raw": 200,
   "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-10-06T12:46:15Z",
-      "price_usd": 2.0233343536873267,
-      "top10_holder_pct": 88.6571,
-      "bull_probability_pct": 41.77,
-      "dex": {
-        "buys_24h": 23283.0,
-        "sells_24h": 22533.0,
-        "txn_total_24h": 45816,
-        "buy_sell_ratio_24h": 1.0333
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-10-06T17:41:17Z",
       "price_usd": 2.0145649738382074,
@@ -3602,15 +3584,33 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2026-12-13T12:14:31Z",
+      "price_usd": 0.741621982253744,
+      "top10_holder_pct": 87.619,
+      "bull_probability_pct": 42.01,
+      "dex": {
+        "buys_24h": 2546.0,
+        "sells_24h": 2427.0,
+        "txn_total_24h": 4973,
+        "buy_sell_ratio_24h": 1.049
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
     {
       "day": "2026-10-06",
-      "price_usd": 2.0189,
-      "top10_holder_pct": 88.6406,
-      "bull_probability_pct": 41.315,
-      "samples": 2
+      "price_usd": 2.0146,
+      "top10_holder_pct": 88.6241,
+      "bull_probability_pct": 40.86,
+      "samples": 1
     },
     {
       "day": "2026-10-07",
@@ -4083,10 +4083,10 @@
     },
     {
       "day": "2026-12-13",
-      "price_usd": 0.7409,
-      "top10_holder_pct": 87.7092,
-      "bull_probability_pct": 47.99,
-      "samples": 1
+      "price_usd": 0.7412,
+      "top10_holder_pct": 87.6641,
+      "bull_probability_pct": 45.0,
+      "samples": 2
     }
   ]
 }
