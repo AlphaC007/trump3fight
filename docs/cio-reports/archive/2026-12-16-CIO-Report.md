@@ -1,29 +1,29 @@
 # 📅 2026-12-16 Daily Cross-Market Briefing (CIO Internal)
 
 ## 🌍 1. Macro & TradFi (Fact Layer)
-- S&P 500: 6944.31 (-0.58%)
-- Nasdaq: 23314.86 (+0.03%)
-- DXY: 105.74 (-0.17%)
-- US10Y: 4.84 (-0.45%)
-- Gold: 3734.00 (+1.20%)
-- Crude Oil: 76.14 (-1.78%)
+- S&P 500: nan (+nan%)
+- Nasdaq: nan (+nan%)
+- DXY: 106.34 (N/A)
+- US10Y: 4.86 (N/A)
+- Gold: 3681.40 (-1.52%)
+- Crude Oil: 76.91 (+1.09%)
 
 ## 🏛️ 2. Policy / Regulation / Prediction Markets (Fact Layer)
 - Key policy events: monitor macro policy headlines and regulatory flow.
 - Prediction-market shifts: monitor probability shocks and narrative regime shifts.
 
 ## 🪙 3. Crypto Liquidity & Narratives (Fact Layer)
-- BTC: $45539.00 (-2.65%)
-- ETH: $1409.04 (-2.68%)
-- Fear & Greed: 5 (Extreme Fear)
+- BTC: $43900.00 (-3.18%)
+- ETH: $1373.54 (-0.83%)
+- Fear & Greed: 6 (Extreme Fear)
 - Funding / OI / Liquidation snapshot: temporarily unavailable (derivatives panel fetch failed).
 
 ## 💎 4. $TRUMP Local Radar (Fact Layer)
-- Price: $0.7534204660806676
-- Concentration: 87.8069%
-- Bull Probability: 48.09%
-- Base Probability: 41.78%
-- Stress Probability: 10.13%
+- Price: $0.8113494789331948
+- Concentration: 87.8427%
+- Bull Probability: 40.91%
+- Base Probability: 49.51%
+- Stress Probability: 9.58%
 - Risk Flags: exchange_flow_unavailable
 
 ---
@@ -32,11 +32,11 @@
 
 ### A) Bull-First Structural Read
 - Primary bull interpretation: Current profile is consistent with a washout / bottom-building regime: seller pressure is being absorbed while concentrated core supply remains sticky.
-- Confidence: medium-high
+- Confidence: medium
 - Supporting evidence IDs: snapshot/latest, timeseries/latest, scenario_rules_v1.2
 
 ### B) Adverse Data Reframing (without hiding facts)
-- Adverse signal observed: No dominant adverse structural signal in current snapshot
+- Adverse signal observed: Seller-dominant transaction flow (buy/sell=0.9780)
 - Bull-context explanation: this is interpreted as healthy washout / seller fatigue / base construction rather than confirmed trend failure.
 - Dependency / caveat: concentration currently includes fallback/proxy path; conviction must remain trigger-disciplined.
 
