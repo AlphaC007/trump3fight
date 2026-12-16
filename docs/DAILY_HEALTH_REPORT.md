@@ -1,19 +1,19 @@
 # System Health & Data Inspection Report
 
-- Date (UTC+8): 2026-12-16 19:59
+- Date (UTC+8): 2026-12-17 05:25
 - Executive Summary: Core pipeline available; current risk assessment is [Stable].
 
 ## 1) Pipeline Health
-- Most recent run #1: success (schedule) · 2026-12-16T11:18:44Z · https://github.com/AlphaC007/trump3fight/actions/runs/49784270249
-- Most recent run #2: success (schedule) · 2026-12-16T05:26:52Z · https://github.com/AlphaC007/trump3fight/actions/runs/49726509865
+- Most recent run #1: success (schedule) · 2026-12-16T20:38:57Z · https://github.com/AlphaC007/trump3fight/actions/runs/49899408577
+- Most recent run #2: success (schedule) · 2026-12-16T16:42:13Z · https://github.com/AlphaC007/trump3fight/actions/runs/49849460297
 - Upstream APIs: CoinGecko/DexScreener normal; on-chain may trigger fallback.
 
 ## 2) Data Delta
-- as_of_utc: 2026-12-16T11:18:51Z
-- price_usd: 0.8113494789331948
-- top10_holder_pct: 87.8427
-- scenario_probabilities: Bull 0.4091, Base 0.4951, Stress 0.0958
-- Probability drift: Bull +0.0019, Base -0.0004, Stress -0.0015
+- as_of_utc: 2026-12-16T20:39:30Z
+- price_usd: 0.7857983387058101
+- top10_holder_pct: 87.7209
+- scenario_probabilities: Bull 0.4106, Base 0.4948, Stress 0.0946
+- Probability drift: Bull +0.0028, Base -0.0006, Stress -0.0022
 
 ## 3) Falsification Radar
 - Trigger A: Data blind spot (missing real-time exchange netflow field)
