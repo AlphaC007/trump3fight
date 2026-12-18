@@ -1,26 +1,8 @@
 {
-  "generated_at_utc": "2026-12-17T17:29:01.160257Z",
+  "generated_at_utc": "2026-12-18T04:28:56.562297Z",
   "count_raw": 200,
-  "count_daily": 68,
+  "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-10-11T12:07:45Z",
-      "price_usd": 1.8752208718478955,
-      "top10_holder_pct": 88.6215,
-      "bull_probability_pct": 48.51,
-      "dex": {
-        "buys_24h": 3297.0,
-        "sells_24h": 2749.0,
-        "txn_total_24h": 6046,
-        "buy_sell_ratio_24h": 1.1993
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-10-11T17:08:28Z",
       "price_usd": 1.9204296301508523,
@@ -3602,15 +3584,33 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2026-12-18T04:28:55Z",
+      "price_usd": 0.7612834339890461,
+      "top10_holder_pct": 87.8067,
+      "bull_probability_pct": 48.65,
+      "dex": {
+        "buys_24h": 6830.0,
+        "sells_24h": 5550.0,
+        "txn_total_24h": 12380,
+        "buy_sell_ratio_24h": 1.2306
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
     {
       "day": "2026-10-11",
-      "price_usd": 1.8978,
-      "top10_holder_pct": 88.6243,
-      "bull_probability_pct": 48.315,
-      "samples": 2
+      "price_usd": 1.9204,
+      "top10_holder_pct": 88.6271,
+      "bull_probability_pct": 48.12,
+      "samples": 1
     },
     {
       "day": "2026-10-12",
@@ -4080,6 +4080,13 @@
       "top10_holder_pct": 87.8466,
       "bull_probability_pct": 45.9467,
       "samples": 3
+    },
+    {
+      "day": "2026-12-18",
+      "price_usd": 0.7613,
+      "top10_holder_pct": 87.8067,
+      "bull_probability_pct": 48.65,
+      "samples": 1
     }
   ]
 }
