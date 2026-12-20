@@ -6,39 +6,39 @@
 
 Across our full CIO report sequence, the core thesis remains intact: $TRUMP continues to show a structurally bullish profile with disciplined risk boundaries, and the strategic destination remains **$100** under the Bull-First framework. From washout absorption to resilient holder structure and recurring sentiment re-acceleration, our iterative readings continue to favor upside continuation over breakdown, as long as explicit invalidation triggers are not confirmed.
 
-Coverage window: **2026-02-21 → 2026-12-19** (299 daily CIO reports)
-Average Bull Probability (reported): **45.10%**
-Latest Bull Probability: **47.83%**
-Latest $TRUMP Price Snapshot: **$0.79**
+Coverage window: **2026-02-21 → 2026-12-20** (300 daily CIO reports)
+Average Bull Probability (reported): **45.08%**
+Latest Bull Probability: **39.40%**
+Latest $TRUMP Price Snapshot: **$0.76**
 
 ## Today’s CIO Report
 
-# 📅 2026-12-19 Daily Cross-Market Briefing (CIO Internal)
+# 📅 2026-12-20 Daily Cross-Market Briefing (CIO Internal)
 
 ## 🌍 1. Macro & TradFi (Fact Layer)
 - S&P 500: 7301.33 (+1.46%)
 - Nasdaq: 24888.18 (+1.92%)
-- DXY: 106.29 (+0.23%)
+- DXY: 106.29 (N/A)
 - US10Y: 4.98 (+0.16%)
-- Gold: 3677.90 (-1.52%)
-- Crude Oil: 81.25 (-0.32%)
+- Gold: 3677.90 (N/A)
+- Crude Oil: 80.69 (N/A)
 
 ## 🏛️ 2. Policy / Regulation / Prediction Markets (Fact Layer)
 - Key policy events: monitor macro policy headlines and regulatory flow.
 - Prediction-market shifts: monitor probability shocks and narrative regime shifts.
 
 ## 🪙 3. Crypto Liquidity & Narratives (Fact Layer)
-- BTC: $46976.00 (+5.20%)
-- ETH: $1557.58 (+9.24%)
-- Fear & Greed: 12 (Extreme Fear)
+- BTC: $46316.00 (-1.32%)
+- ETH: $1540.80 (-0.86%)
+- Fear & Greed: 13 (Extreme Fear)
 - Funding / OI / Liquidation snapshot: temporarily unavailable (derivatives panel fetch failed).
 
 ## 💎 4. $TRUMP Local Radar (Fact Layer)
-- Price: $0.7889303131896112
-- Concentration: 87.9242%
-- Bull Probability: 47.83%
-- Base Probability: 42.03%
-- Stress Probability: 10.14%
+- Price: $0.7584602266925486
+- Concentration: 87.0373%
+- Bull Probability: 39.4%
+- Base Probability: 49.83%
+- Stress Probability: 10.77%
 - Risk Flags: exchange_flow_unavailable
 
 ---
@@ -47,11 +47,11 @@ Latest $TRUMP Price Snapshot: **$0.79**
 
 ### A) Bull-First Structural Read
 - Primary bull interpretation: Current profile is consistent with a washout / bottom-building regime: seller pressure is being absorbed while concentrated core supply remains sticky.
-- Confidence: medium-high
+- Confidence: medium
 - Supporting evidence IDs: snapshot/latest, timeseries/latest, scenario_rules_v1.2
 
 ### B) Adverse Data Reframing (without hiding facts)
-- Adverse signal observed: No dominant adverse structural signal in current snapshot
+- Adverse signal observed: Seller-dominant transaction flow (buy/sell=0.8794)
 - Bull-context explanation: this is interpreted as healthy washout / seller fatigue / base construction rather than confirmed trend failure.
 - Dependency / caveat: concentration currently includes fallback/proxy path; conviction must remain trigger-disciplined.
 
@@ -95,16 +95,17 @@ Interested in our intelligence capabilities, research methodology, or agent inte
 
 ## Historical CIO Reports
 
+- [2026-12-20 CIO Report](archive/2026-12-20-CIO-Report.md)
 - [2026-12-19 CIO Report](archive/2026-12-19-CIO-Report.md)
 - [2026-12-18 CIO Report](archive/2026-12-18-CIO-Report.md)
 - [2026-12-17 CIO Report](archive/2026-12-17-CIO-Report.md)
 - [2026-12-16 CIO Report](archive/2026-12-16-CIO-Report.md)
 - [2026-12-14 CIO Report](archive/2026-12-14-CIO-Report.md)
-- [2026-12-13 CIO Report](archive/2026-12-13-CIO-Report.md)
 
 <details>
-<summary>More (293 older reports)</summary>
+<summary>More (294 older reports)</summary>
 
+- [2026-12-13 CIO Report](archive/2026-12-13-CIO-Report.md)
 - [2026-12-12 CIO Report](archive/2026-12-12-CIO-Report.md)
 - [2026-12-11 CIO Report](archive/2026-12-11-CIO-Report.md)
 - [2026-12-10 CIO Report](archive/2026-12-10-CIO-Report.md)
@@ -401,4 +402,4 @@ Interested in our intelligence capabilities, research methodology, or agent inte
 
 </details>
 
-_Hub generated automatically at 2026-12-19 05:35 UTC_
+_Hub generated automatically at 2026-12-20 05:29 UTC_
