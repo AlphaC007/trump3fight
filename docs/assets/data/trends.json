@@ -1,26 +1,8 @@
 {
-  "generated_at_utc": "2026-12-21T20:39:07.262063Z",
+  "generated_at_utc": "2026-12-22T05:54:51.920199Z",
   "count_raw": 200,
-  "count_daily": 68,
+  "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-10-15T10:52:35Z",
-      "price_usd": 1.811345851592267,
-      "top10_holder_pct": 88.4467,
-      "bull_probability_pct": 48.26,
-      "dex": {
-        "buys_24h": 6853.0,
-        "sells_24h": 5985.0,
-        "txn_total_24h": 12838,
-        "buy_sell_ratio_24h": 1.145
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-10-15T16:03:32Z",
       "price_usd": 1.8738727392994488,
@@ -3602,15 +3584,33 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2026-12-22T05:54:51Z",
+      "price_usd": 0.7096265345603486,
+      "top10_holder_pct": 87.0087,
+      "bull_probability_pct": 38.13,
+      "dex": {
+        "buys_24h": 464.0,
+        "sells_24h": 593.0,
+        "txn_total_24h": 1057,
+        "buy_sell_ratio_24h": 0.7825
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
     {
       "day": "2026-10-15",
-      "price_usd": 1.8426,
-      "top10_holder_pct": 88.43,
-      "bull_probability_pct": 48.135,
-      "samples": 2
+      "price_usd": 1.8739,
+      "top10_holder_pct": 88.4134,
+      "bull_probability_pct": 48.01,
+      "samples": 1
     },
     {
       "day": "2026-10-16",
@@ -4080,6 +4080,13 @@
       "top10_holder_pct": 86.9422,
       "bull_probability_pct": 42.59,
       "samples": 3
+    },
+    {
+      "day": "2026-12-22",
+      "price_usd": 0.7096,
+      "top10_holder_pct": 87.0087,
+      "bull_probability_pct": 38.13,
+      "samples": 1
     }
   ]
 }

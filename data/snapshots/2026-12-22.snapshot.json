@@ -1,0 +1,67 @@
+{
+  "as_of_utc": "2026-12-22T05:54:51Z",
+  "asset": "TRUMP",
+  "market": {
+    "price_usd": 0.7096265345603486,
+    "mcap_usd": 709625592.963882,
+    "volume_24h_usd": 761400.292659661,
+    "liquidity_usd": 6987661.4562762445,
+    "fdv_usd": 709625592.963882,
+    "buys_24h": 464.0,
+    "sells_24h": 593.0,
+    "txn_total_24h": 1057,
+    "buy_sell_txn_ratio_24h": 0.7825
+  },
+  "onchain": {
+    "top10_holder_pct": 87.0087,
+    "top10_holder_source": "binance-web3",
+    "dex_depth_2pct_usd": null,
+    "exchange_inflow_usd_24h": null,
+    "exchange_outflow_usd_24h": null,
+    "exchange_netflow_usd_24h": null,
+    "exchange_flow_source": null
+  },
+  "derived": {
+    "liq_fdv_ratio": 0.009847,
+    "liquidity_change_24h": -0.0105,
+    "price_change_24h_pct": -4.26
+  },
+  "derivatives": {
+    "source": "binance-futures",
+    "symbol": "TRUMPUSDT",
+    "error": "symbol_not_found:TRUMPUSDT"
+  },
+  "scenario_probabilities": {
+    "Bull": 0.3813,
+    "Base": 0.4987,
+    "Stress": 0.12
+  },
+  "risk_flags": [
+    {
+      "id": "exchange_flow_unavailable",
+      "triggered": true,
+      "severity": "low",
+      "evidence": [
+        "source:dune(optional)"
+      ]
+    }
+  ],
+  "sources": [
+    "binance-web3",
+    "okx-onchainos",
+    "bitget-wallet",
+    "coingecko",
+    "dexscreener"
+  ],
+  "model": {
+    "name": "scenario_prob_v1",
+    "rules_source": "config/scenario_rules.json",
+    "weights": {
+      "liquidity_resilience": 0.1,
+      "onchain_concentration": 0.05,
+      "narrative_volatility_buffer": 0.05,
+      "derivatives_momentum": 0.75,
+      "dex_momentum": 0.05
+    }
+  }
+}
