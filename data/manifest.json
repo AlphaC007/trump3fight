@@ -1,21 +1,21 @@
 {
   "project": "trump-thesis-lab",
   "manifest_version": "1.0.0",
-  "generated_at_utc": "2026-12-22T06:55:46Z",
-  "latest_snapshot_date": "2026-12-22",
+  "generated_at_utc": "2026-12-23T06:24:05Z",
+  "latest_snapshot_date": "2026-12-23",
   "pipeline_version": "v1.0.0-Stable-RAG",
   "artifacts": {
     "snapshot": {
-      "path": "data/snapshots/2026-12-22.snapshot.json",
-      "sha256": "2d3e2c1792a454d9cf54166cc6be34ff27b8ae7d8f45db932c2ed50c5abfb976"
+      "path": "data/snapshots/2026-12-23.snapshot.json",
+      "sha256": "884a40e88c52bbe00f6ddf303dc0e3d91ce1e091eee26a7cb0b8947058172655"
     },
     "trends_dataset": {
       "path": "docs/assets/data/trends.json",
-      "sha256": "fdd3b768368639a8642df739ea097b7f99416cfd863a2ff1aaf5799191e99952"
+      "sha256": "63d44e3f1f1c82a281e04f1c987e9a9a767b487a4528cd57a0f6a04cef7c9dec"
     },
     "cio_report": {
-      "path": "reports/cio_briefings/2026-12-22-CIO-Report.md",
-      "sha256": "28c202867e246d225832794499d6089622b5e53e6ab4f20f0b62025f00b00ce7"
+      "path": "reports/cio_briefings/2026-12-23-CIO-Report.md",
+      "sha256": "3eb2af17ee49849eb3133723035a29a118cd15c7a22d7b05640b47ba9d9e318c"
     }
   },
   "source_priority": [
