@@ -1,26 +1,8 @@
 {
-  "generated_at_utc": "2026-12-24T18:08:14.030557Z",
+  "generated_at_utc": "2026-12-25T05:02:11.008591Z",
   "count_raw": 200,
-  "count_daily": 68,
+  "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-10-18T10:24:52Z",
-      "price_usd": 1.7347956351858713,
-      "top10_holder_pct": 88.1324,
-      "bull_probability_pct": 48.13,
-      "dex": {
-        "buys_24h": 7675.0,
-        "sells_24h": 6871.0,
-        "txn_total_24h": 14546,
-        "buy_sell_ratio_24h": 1.117
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-10-18T15:10:04Z",
       "price_usd": 1.6975526721075436,
@@ -3602,15 +3584,33 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2026-12-25T05:02:10Z",
+      "price_usd": 0.7695142443299968,
+      "top10_holder_pct": 86.9717,
+      "bull_probability_pct": 47.99,
+      "dex": {
+        "buys_24h": 2034.0,
+        "sells_24h": 1872.0,
+        "txn_total_24h": 3906,
+        "buy_sell_ratio_24h": 1.0865
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
     {
       "day": "2026-10-18",
-      "price_usd": 1.7162,
-      "top10_holder_pct": 88.1433,
-      "bull_probability_pct": 48.105,
-      "samples": 2
+      "price_usd": 1.6976,
+      "top10_holder_pct": 88.1543,
+      "bull_probability_pct": 48.08,
+      "samples": 1
     },
     {
       "day": "2026-10-19",
@@ -4080,6 +4080,13 @@
       "top10_holder_pct": 86.8948,
       "bull_probability_pct": 46.2833,
       "samples": 3
+    },
+    {
+      "day": "2026-12-25",
+      "price_usd": 0.7695,
+      "top10_holder_pct": 86.9717,
+      "bull_probability_pct": 47.99,
+      "samples": 1
     }
   ]
 }
