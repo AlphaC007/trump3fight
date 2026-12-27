@@ -1,62 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T08:08:45.195883Z",
+  "generated_at_utc": "2026-12-27T08:10:22.470414Z",
   "count_raw": 200,
   "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-10-19T18:04:39Z",
-      "price_usd": 1.7019316519868473,
-      "top10_holder_pct": 88.1388,
-      "bull_probability_pct": 40.17,
-      "dex": {
-        "buys_24h": 5883.0,
-        "sells_24h": 6325.0,
-        "txn_total_24h": 12208,
-        "buy_sell_ratio_24h": 0.9301
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
-    {
-      "ts": "2026-10-20T03:58:05Z",
-      "price_usd": 1.700408677343252,
-      "top10_holder_pct": 88.1779,
-      "bull_probability_pct": 40.77,
-      "dex": {
-        "buys_24h": 5230.0,
-        "sells_24h": 5397.0,
-        "txn_total_24h": 10627,
-        "buy_sell_ratio_24h": 0.9691
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
-    {
-      "ts": "2026-10-20T10:56:38Z",
-      "price_usd": 1.6830614423494572,
-      "top10_holder_pct": 88.1811,
-      "bull_probability_pct": 47.96,
-      "dex": {
-        "buys_24h": 5197.0,
-        "sells_24h": 4819.0,
-        "txn_total_24h": 10016,
-        "buy_sell_ratio_24h": 1.0784
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-10-20T16:06:55Z",
       "price_usd": 1.7790995688368774,
@@ -3602,22 +3548,69 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2026-12-26T12:27:36Z",
+      "price_usd": 0.7567720284742122,
+      "top10_holder_pct": 86.8946,
+      "bull_probability_pct": 41.45,
+      "dex": {
+        "buys_24h": 1166.0,
+        "sells_24h": 1151.0,
+        "txn_total_24h": 2317,
+        "buy_sell_ratio_24h": 1.013
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
+    },
+    {
+      "ts": "2026-12-26T17:11:37Z",
+      "price_usd": 0.7494680531761688,
+      "top10_holder_pct": 86.7991,
+      "bull_probability_pct": 48.03,
+      "dex": {
+        "buys_24h": 1121.0,
+        "sells_24h": 1025.0,
+        "txn_total_24h": 2146,
+        "buy_sell_ratio_24h": 1.0937
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
+    },
+    {
+      "ts": "2026-12-27T04:49:54Z",
+      "price_usd": 0.7474853947978197,
+      "top10_holder_pct": 86.9158,
+      "bull_probability_pct": 48.83,
+      "dex": {
+        "buys_24h": 1631.0,
+        "sells_24h": 1283.0,
+        "txn_total_24h": 2914,
+        "buy_sell_ratio_24h": 1.2712
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
     {
-      "day": "2026-10-19",
-      "price_usd": 1.7019,
-      "top10_holder_pct": 88.1388,
-      "bull_probability_pct": 40.17,
-      "samples": 1
-    },
-    {
       "day": "2026-10-20",
-      "price_usd": 1.7209,
-      "top10_holder_pct": 88.1676,
-      "bull_probability_pct": 45.74,
-      "samples": 3
+      "price_usd": 1.7791,
+      "top10_holder_pct": 88.1437,
+      "bull_probability_pct": 48.49,
+      "samples": 1
     },
     {
       "day": "2026-10-21",
@@ -4083,9 +4076,16 @@
     },
     {
       "day": "2026-12-26",
-      "price_usd": 0.759,
-      "top10_holder_pct": 86.9231,
-      "bull_probability_pct": 41.74,
+      "price_usd": 0.7551,
+      "top10_holder_pct": 86.8723,
+      "bull_probability_pct": 43.74,
+      "samples": 3
+    },
+    {
+      "day": "2026-12-27",
+      "price_usd": 0.7475,
+      "top10_holder_pct": 86.9158,
+      "bull_probability_pct": 48.83,
       "samples": 1
     }
   ]
