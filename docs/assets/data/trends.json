@@ -1,26 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T19:19:32.049312Z",
+  "generated_at_utc": "2027-01-01T05:50:45.232208Z",
   "count_raw": 200,
-  "count_daily": 68,
+  "count_daily": 69,
   "points_raw": [
-    {
-      "ts": "2026-10-25T10:45:00Z",
-      "price_usd": 1.640585308594062,
-      "top10_holder_pct": 88.1811,
-      "bull_probability_pct": 48.53,
-      "dex": {
-        "buys_24h": 8939.0,
-        "sells_24h": 7417.0,
-        "txn_total_24h": 16356,
-        "buy_sell_ratio_24h": 1.2052
-      },
-      "derivatives": {
-        "taker_buy_sell_ratio_1d": null,
-        "funding_rate": null,
-        "open_interest": null,
-        "open_interest_24h_change_pct": null
-      }
-    },
     {
       "ts": "2026-10-25T15:21:03Z",
       "price_usd": 1.6576812237866287,
@@ -3602,15 +3584,33 @@
         "open_interest": null,
         "open_interest_24h_change_pct": null
       }
+    },
+    {
+      "ts": "2027-01-01T05:50:44Z",
+      "price_usd": 0.742408087038209,
+      "top10_holder_pct": 87.0509,
+      "bull_probability_pct": 41.97,
+      "dex": {
+        "buys_24h": 3353.0,
+        "sells_24h": 3205.0,
+        "txn_total_24h": 6558,
+        "buy_sell_ratio_24h": 1.0462
+      },
+      "derivatives": {
+        "taker_buy_sell_ratio_1d": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "open_interest_24h_change_pct": null
+      }
     }
   ],
   "points_daily": [
     {
       "day": "2026-10-25",
-      "price_usd": 1.6491,
-      "top10_holder_pct": 88.1755,
-      "bull_probability_pct": 48.545,
-      "samples": 2
+      "price_usd": 1.6577,
+      "top10_holder_pct": 88.1699,
+      "bull_probability_pct": 48.56,
+      "samples": 1
     },
     {
       "day": "2026-10-26",
@@ -4080,6 +4080,13 @@
       "top10_holder_pct": 87.0092,
       "bull_probability_pct": 40.82,
       "samples": 3
+    },
+    {
+      "day": "2027-01-01",
+      "price_usd": 0.7424,
+      "top10_holder_pct": 87.0509,
+      "bull_probability_pct": 41.97,
+      "samples": 1
     }
   ]
 }
