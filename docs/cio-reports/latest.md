@@ -6,14 +6,14 @@
 
 Across our full CIO report sequence, the core thesis remains intact: $TRUMP continues to show a structurally bullish profile with disciplined risk boundaries, and the strategic destination remains **$100** under the Bull-First framework. From washout absorption to resilient holder structure and recurring sentiment re-acceleration, our iterative readings continue to favor upside continuation over breakdown, as long as explicit invalidation triggers are not confirmed.
 
-Coverage window: **2026-02-21 → 2027-01-01** (312 daily CIO reports)
-Average Bull Probability (reported): **45.01%**
-Latest Bull Probability: **41.97%**
-Latest $TRUMP Price Snapshot: **$0.74**
+Coverage window: **2026-02-21 → 2027-01-02** (313 daily CIO reports)
+Average Bull Probability (reported): **45.03%**
+Latest Bull Probability: **48.59%**
+Latest $TRUMP Price Snapshot: **$0.70**
 
 ## Today’s CIO Report
 
-# 📅 2027-01-01 Daily Cross-Market Briefing (CIO Internal)
+# 📅 2027-01-02 Daily Cross-Market Briefing (CIO Internal)
 
 ## 🌍 1. Macro & TradFi (Fact Layer)
 - S&P 500: 7265.61 (-0.90%)
@@ -28,17 +28,17 @@ Latest $TRUMP Price Snapshot: **$0.74**
 - Prediction-market shifts: monitor probability shocks and narrative regime shifts.
 
 ## 🪙 3. Crypto Liquidity & Narratives (Fact Layer)
-- BTC: $49284.00 (-3.32%)
-- ETH: $1597.14 (-2.70%)
-- Fear & Greed: 19 (Extreme Fear)
+- BTC: $46898.00 (-4.95%)
+- ETH: $1524.95 (-4.83%)
+- Fear & Greed: 12 (Extreme Fear)
 - Funding / OI / Liquidation snapshot: temporarily unavailable (derivatives panel fetch failed).
 
 ## 💎 4. $TRUMP Local Radar (Fact Layer)
-- Price: $0.742408087038209
-- Concentration: 87.0509%
-- Bull Probability: 41.97%
-- Base Probability: 49.29%
-- Stress Probability: 8.74%
+- Price: $0.6952183092638577
+- Concentration: 87.0959%
+- Bull Probability: 48.59%
+- Base Probability: 41.3%
+- Stress Probability: 10.11%
 - Risk Flags: exchange_flow_unavailable
 
 ---
@@ -47,7 +47,7 @@ Latest $TRUMP Price Snapshot: **$0.74**
 
 ### A) Bull-First Structural Read
 - Primary bull interpretation: Current profile is consistent with a washout / bottom-building regime: seller pressure is being absorbed while concentrated core supply remains sticky.
-- Confidence: medium
+- Confidence: medium-high
 - Supporting evidence IDs: snapshot/latest, timeseries/latest, scenario_rules_v1.2
 
 ### B) Adverse Data Reframing (without hiding facts)
@@ -95,16 +95,17 @@ Interested in our intelligence capabilities, research methodology, or agent inte
 
 ## Historical CIO Reports
 
+- [2027-01-02 CIO Report](archive/2027-01-02-CIO-Report.md)
 - [2027-01-01 CIO Report](archive/2027-01-01-CIO-Report.md)
 - [2026-12-31 CIO Report](archive/2026-12-31-CIO-Report.md)
 - [2026-12-30 CIO Report](archive/2026-12-30-CIO-Report.md)
 - [2026-12-29 CIO Report](archive/2026-12-29-CIO-Report.md)
 - [2026-12-28 CIO Report](archive/2026-12-28-CIO-Report.md)
-- [2026-12-27 CIO Report](archive/2026-12-27-CIO-Report.md)
 
 <details>
-<summary>More (306 older reports)</summary>
+<summary>More (307 older reports)</summary>
 
+- [2026-12-27 CIO Report](archive/2026-12-27-CIO-Report.md)
 - [2026-12-26 CIO Report](archive/2026-12-26-CIO-Report.md)
 - [2026-12-25 CIO Report](archive/2026-12-25-CIO-Report.md)
 - [2026-12-24 CIO Report](archive/2026-12-24-CIO-Report.md)
@@ -414,4 +415,4 @@ Interested in our intelligence capabilities, research methodology, or agent inte
 
 </details>
 
-_Hub generated automatically at 2027-01-01 07:27 UTC_
+_Hub generated automatically at 2027-01-02 06:55 UTC_
